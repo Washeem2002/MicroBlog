@@ -1,0 +1,44 @@
+<div class="border-b border-gray-800 p-4 hover:bg-gray-900 transition duration-200">
+
+  <div class="flex space-x-3">
+
+    <!-- Avatar -->
+    <img
+      src="https://i.pravatar.cc/40"
+      class="h-10 w-10 rounded-full"
+    />
+
+    <div class="flex-1">
+
+      <!-- Header -->
+      <div class="flex items-center space-x-2">
+        <span class="font-bold">{{ postData.name }}</span>
+        <span class="text-gray-500 text-sm">
+          {{ postData.username }} · 2h
+        </span>
+      </div>
+
+      <!-- Content -->
+      <p class="mt-2 text-gray-200 leading-relaxed">
+        {{ postData.content }}
+      </p>
+
+      <!-- 🔥 Image Section -->
+      <div *ngIf="postData.image" class="mt-3">
+        <img
+          [src]="postData.image"
+          class="rounded-2xl border border-gray-700 w-full max-h-[500px] object-cover"
+        />
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="flex justify-between mt-4 text-gray-500 text-sm max-w-md">
+        <button class="hover:text-blue-400 transition">💬 12</button>
+        <button class="hover:text-green-400 transition">🔁 5</button>
+        <button class="hover:text-red-400 transition">❤️ 30</button>
+        <button class="hover:text-blue-400 transition">📤</button>
+      </div>
+
+    </div>
+  </div>
+</div>

@@ -1,0 +1,28 @@
+<div class="bg-black text-white min-h-screen flex justify-center">
+  <div class="flex w-full max-w-7xl">
+
+    <!-- Sidebar -->
+    <div class="hidden xl:block xl:w-1/5 border-r border-gray-800">
+      <div class="sticky top-0 h-screen">
+        <app-sidebar></app-sidebar>
+      </div>
+    </div>
+
+    <!-- Feed -->
+    <div class="w-full  xl:w-3/5 border-r border-gray-800">
+<router-outlet></router-outlet>
+    </div>
+
+    <!-- Right Panel -->
+    <div class="hidden xl:block xl:w-1/4 p-4">
+      <div class="sticky top-0">
+        <app-right-panel></app-right-panel>
+      </div>
+    </div>
+
+  </div>
+  
+</div>
+<div class="block xl:hidden sticky bottom-0 bg-white bg-opacity-80 backdrop-blur-md border-b border-gray-800 p-4">
+  <h2 class="text-xl font-bold">Home</h2>
+</div>
